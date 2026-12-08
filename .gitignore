@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+# datasets are large / licensed: never commit raw data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/saved/*
+!models/saved/.gitkeep
+# private backups of the DM-scale run
+models_backup_DM/
+reports_backup_DM/
+
+# app history (local usage data)
+reports/assessment_history.csv
+
+# editor / OS files
+.vscode/
+Thumbs.db
+.DS_Store
+*.log
+*.joblib

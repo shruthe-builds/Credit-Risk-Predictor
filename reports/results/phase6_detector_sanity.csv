@@ -1,0 +1,6 @@
+corruption,iforest_only,mahalanobis_only,ood_pct,data_reliability,flagged_share
+extreme_values,0.6676500000000001,0.98485,0.8230750000000001,1.0,1.0
+implausible_combo,0.5492750000000001,0.6728125,0.6166875,0.6166875,0.0
+missing,0.3085875,0.39032500000000003,0.3438125,0.955575,0.915
+unseen_category,0.5089875,0.8340375,0.6810499999999999,1.0,1.0
+(clean rows flagged),,,,,0.01

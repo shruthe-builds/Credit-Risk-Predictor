@@ -1,0 +1,118 @@
+{
+  "validation": {
+    "n_rows": 1000,
+    "n_features": 20,
+    "missing_total": 0,
+    "missing_by_column": {},
+    "duplicate_rows": 0,
+    "target_values": [
+      0,
+      1
+    ],
+    "target_counts": {
+      "0": 700,
+      "1": 300
+    },
+    "high_risk_rate": 0.3,
+    "numeric_summary": {
+      "duration": {
+        "count": 1000.0,
+        "mean": 20.9,
+        "std": 12.06,
+        "min": 4.0,
+        "25%": 12.0,
+        "50%": 18.0,
+        "75%": 24.0,
+        "max": 72.0
+      },
+      "amount": {
+        "count": 1000.0,
+        "mean": 41810296.16,
+        "std": 38782733.47,
+        "min": 300000.0,
+        "25%": 15626309.25,
+        "50%": 28733704.5,
+        "75%": 51441511.0,
+        "max": 250000000.0
+      },
+      "installment_rate": {
+        "count": 1000.0,
+        "mean": 2.97,
+        "std": 1.12,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 3.0,
+        "75%": 4.0,
+        "max": 4.0
+      },
+      "present_residence": {
+        "count": 1000.0,
+        "mean": 2.84,
+        "std": 1.1,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 3.0,
+        "75%": 4.0,
+        "max": 4.0
+      },
+      "age": {
+        "count": 1000.0,
+        "mean": 35.55,
+        "std": 11.38,
+        "min": 19.0,
+        "25%": 27.0,
+        "50%": 33.0,
+        "75%": 42.0,
+        "max": 75.0
+      },
+      "number_credits": {
+        "count": 1000.0,
+        "mean": 1.41,
+        "std": 0.58,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 2.0,
+        "max": 4.0
+      },
+      "people_liable": {
+        "count": 1000.0,
+        "mean": 1.16,
+        "std": 0.36,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "max": 2.0
+      }
+    },
+    "categorical_cardinality": {
+      "status": 4,
+      "credit_history": 5,
+      "purpose": 10,
+      "savings": 5,
+      "employment_duration": 5,
+      "personal_status_sex": 4,
+      "other_debtors": 3,
+      "property": 4,
+      "other_installment_plans": 3,
+      "housing": 3,
+      "job": 4,
+      "telephone": 2,
+      "foreign_worker": 2
+    },
+    "problems": [],
+    "ok": true
+  },
+  "split_sizes": {
+    "train": 600,
+    "val": 200,
+    "test": 200
+  },
+  "high_risk_rate": {
+    "train": 0.3,
+    "val": 0.3,
+    "test": 0.3
+  },
+  "n_features_after_encoding": 61
+}

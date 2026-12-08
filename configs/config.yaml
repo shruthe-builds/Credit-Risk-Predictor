@@ -1,0 +1,20 @@
+# Central configuration. Nothing in src/ should hard-code these values.
+seed: 42
+
+dataset:
+  name: german_credit          # german_credit | home_credit | taiwan_default (later phases)
+  raw_file: german.data        # place in data/raw/  (a labelled CSV with a credit_risk column also works)
+
+split:
+  # Stratified. Test set is only used for final evaluation.
+  # validation is used for calibration + threshold selection (never the test set).
+  train_size: 0.60
+  val_size: 0.20
+  test_size: 0.20
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  models_dir: models/saved
+  results_dir: reports/results
+  figures_dir: reports/figures

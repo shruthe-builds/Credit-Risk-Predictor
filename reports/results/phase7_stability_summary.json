@@ -1,0 +1,31 @@
+{
+  "explained_model": "lightgbm",
+  "additivity_max_error": 4.440892098500626e-16,
+  "explained_model_agreement_spearman": 0.9574229355733894,
+  "stability_vs_abs_error_spearman": 0.19122510627190492,
+  "stability_vs_confidence_margin_spearman": -0.14420541629315542,
+  "main_scale": 0.05,
+  "n_rep": 20,
+  "k_stability": 5,
+  "n_val": 200,
+  "stability_by_scale": {
+    "0.02": {
+      "mean": 0.9807,
+      "std": 0.0315,
+      "p10": 0.9277,
+      "median": 0.9975
+    },
+    "0.05": {
+      "mean": 0.9486,
+      "std": 0.0472,
+      "p10": 0.8757,
+      "median": 0.9574
+    },
+    "0.1": {
+      "mean": 0.9148,
+      "std": 0.0572,
+      "p10": 0.8364,
+      "median": 0.9214
+    }
+  }
+}

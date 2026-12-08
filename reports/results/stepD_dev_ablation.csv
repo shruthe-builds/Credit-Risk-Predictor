@@ -1,0 +1,6 @@
+variant,aurc,risk@100%cov,n_signals,error_auroc,auroc_ci_low,auroc_ci_high,risk@90%cov,risk@80%cov,risk@70%cov,risk@60%cov,aurc_improvement_vs_confidence,ci_low,ci_high,verdict
+no_referral (always automate),0.345,0.345,,,,,,,,,,,,
+C0_confidence_only,0.2006,0.345,1.0,0.7102,0.6739,0.747,0.3208,0.2906,0.2571,0.2354,,,,
+C_plus_disagreement,0.1994,0.345,3.0,0.7067,0.6692,0.7436,0.3236,0.2922,0.2607,0.2375,0.0013,-0.0026,0.0049,CI includes 0 (no clear difference)
+D_plus_data_reliability,0.2027,0.345,4.0,0.7116,0.6746,0.7486,0.325,0.2906,0.2554,0.2312,-0.002,-0.0138,0.0087,CI includes 0 (no clear difference)
+E_full_CRRG,0.2046,0.345,5.0,0.7121,0.6744,0.7488,0.3278,0.2922,0.2554,0.2354,-0.004,-0.016,0.0076,CI includes 0 (no clear difference)

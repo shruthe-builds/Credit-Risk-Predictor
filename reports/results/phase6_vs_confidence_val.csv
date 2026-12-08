@@ -1,0 +1,3 @@
+,aurc_improvement,ci_low,ci_high,verdict
+data_reliability,-0.13721047562434896,-0.21096110494638068,-0.07274240655948688,CI excludes 0 (signal WORSE)
+confidence_plus_data,-0.009656830209848241,-0.034613821068849644,0.01164362567965087,CI includes 0 (no clear difference)

@@ -1,0 +1,6 @@
+inputs,n,automated_by_confidence_only_gate,automated_by_crrg,referred_by_crrg,insufficient_evidence_by_crrg
+clean,200,0.805,0.8,0.195,0.005
+extreme_values,200,0.745,0.0,0.005,0.995
+implausible_combo,200,0.805,0.755,0.235,0.01
+missing,200,0.795,0.065,0.02,0.915
+unseen_category,200,0.815,0.0,0.0,1.0
